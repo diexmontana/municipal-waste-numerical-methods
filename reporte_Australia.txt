@@ -1,0 +1,68 @@
+REPORTE DE ANALISIS - Australia
+-----------------------------------------
+1. Informacion general
+   - Años analizados: 2003 – 2015
+   - Numero de puntos de datos: 4
+
+2. Estadisticas basicas
+   - Min reciclaje observado: 30.34 %
+   - Max reciclaje observado: 45.17 %
+   - Promedio real: 39.52 %
+   - Mediana: 41.28 %
+   - Desviacion estandar: 6.39
+   - Incremento total 2003→2015: 11.25 puntos porcentuales
+   - Incremento promedio anual: 0.94 puntos porcentuales/año
+
+3. Ajuste polinomico (grado 2)
+   p(t) = -1.752875e-01 * t^2 + 7.052856e+02 * t + -7.094019e+05
+   - Error cuadratico medio (ECM): 1.1195
+   - Error absoluto medio: 0.8639
+   - Error relativo medio: 0.0205
+
+4. Derivada numerica (tasa de cambio)
+   - Mayor incremento: 2.099 puntos porcentuales/año entre 2009 y 2011
+   - Mayor descenso: -0.897 puntos porcentuales/año entre 2011 y 2015
+
+5. Integracion numerica
+   - Integral aproximada (trapecio): 473.607 %*años
+   - Promedio numerico en el periodo: 39.467 %
+
+6. Rangos validos para % objetivo
+   - Rango REAL de reciclaje: [30.34 , 45.17] %
+   - Rango del modelo polinomico: [30.17 , 43.73] %
+   - Rango recomendado: [30.34 , 43.73] %
+
+7. Estadisticas avanzadas
+   - Regresion lineal: y ≈ m*t + b
+       m (pendiente) = 1.050560
+       b (interseccion) = -2071.582320
+   - Correlacion de Pearson (tiempo vs reciclaje): 0.8215
+   - Cambio absoluto medio año-a-año: 6.141 puntos porcentuales
+   - Desviacion estandar de cambios año-a-año: 7.124
+   - Posibles años atipicos (desviacion > 2*sigma del suavizado):
+       * 2009
+       * 2011
+
+8. Proyeccion a 10 años (modelo polinomico vs linea recta)
+   Año   Polinomio   Recta
+   2016      40.632      46.347
+   2017      38.983      47.397
+   2018      36.984      48.448
+   2019      34.634      49.498
+   2020      31.933      50.549
+   2021      28.882      51.599
+   2022      25.480      52.650
+   2023      21.728      53.701
+   2024      17.625      54.751
+   2025      13.172      55.802
+   Nota: Las proyecciones son aproximadas y solo ilustrativas.
+
+9. Archivos de graficas generados
+   - graficas/grafica_original_Australia.png
+   - graficas/grafica_ajuste_Australia.png
+   - graficas/grafica_derivada_Australia.png
+   - graficas/grafica_interpolacion_Australia.png
+   - graficas/grafica_suavizado_Australia.png
+
+-----------------------------------------
+Generado automaticamente por el programa en Octave.

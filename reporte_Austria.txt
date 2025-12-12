@@ -1,0 +1,67 @@
+REPORTE DE ANALISIS - Austria
+-----------------------------------------
+1. Informacion general
+   - Años analizados: 1990 – 2015
+   - Numero de puntos de datos: 26
+
+2. Estadisticas basicas
+   - Min reciclaje observado: 11.36 %
+   - Max reciclaje observado: 31.16 %
+   - Promedio real: 23.86 %
+   - Mediana: 23.96 %
+   - Desviacion estandar: 3.90
+   - Incremento total 1990→2015: 14.88 puntos porcentuales
+   - Incremento promedio anual: 0.60 puntos porcentuales/año
+
+3. Ajuste polinomico (grado 2)
+   p(t) = -2.353120e-02 * t^2 + 9.460942e+01 * t + -9.506992e+04
+   - Error cuadratico medio (ECM): 5.6751
+   - Error absoluto medio: 1.7043
+   - Error relativo medio: 0.0785
+
+4. Derivada numerica (tasa de cambio)
+   - Mayor incremento: 7.090 puntos porcentuales/año entre 1990 y 1991
+   - Mayor descenso: -5.474 puntos porcentuales/año entre 1994 y 1995
+
+5. Integracion numerica
+   - Integral aproximada (trapecio): 601.622 %*años
+   - Promedio numerico en el periodo: 24.065 %
+
+6. Rangos validos para % objetivo
+   - Rango REAL de reciclaje: [11.36 , 31.16] %
+   - Rango del modelo polinomico: [16.92 , 26.62] %
+   - Rango recomendado: [16.92 , 26.62] %
+
+7. Estadisticas avanzadas
+   - Regresion lineal: y ≈ m*t + b
+       m (pendiente) = 0.366973
+       b (interseccion) = -711.001108
+   - Correlacion de Pearson (tiempo vs reciclaje): 0.7192
+   - Cambio absoluto medio año-a-año: 1.740 puntos porcentuales
+   - Desviacion estandar de cambios año-a-año: 2.450
+   - Posibles años atipicos (desviacion > 2*sigma del suavizado):
+       * 1994
+
+8. Proyeccion a 10 años (modelo polinomico vs linea recta)
+   Año   Polinomio   Recta
+   2016      25.852      28.816
+   2017      25.560      29.183
+   2018      25.221      29.550
+   2019      24.835      29.917
+   2020      24.402      30.284
+   2021      23.921      30.651
+   2022      23.394      31.018
+   2023      22.820      31.385
+   2024      22.199      31.752
+   2025      21.530      32.119
+   Nota: Las proyecciones son aproximadas y solo ilustrativas.
+
+9. Archivos de graficas generados
+   - graficas/grafica_original_Austria.png
+   - graficas/grafica_ajuste_Austria.png
+   - graficas/grafica_derivada_Austria.png
+   - graficas/grafica_interpolacion_Austria.png
+   - graficas/grafica_suavizado_Austria.png
+
+-----------------------------------------
+Generado automaticamente por el programa en Octave.
